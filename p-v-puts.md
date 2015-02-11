@@ -1,4 +1,4 @@
-(this post was written by my friend Nicolle Quintero, but it's in a private repo so I'm just copying and pasting it here)
+(this post was written by my friend [Nicolle Quintero](https://github.com/nicollequintero), but it's in a private repo so I'm just copying and pasting it here)
 
 # Understanding p vs puts
 
