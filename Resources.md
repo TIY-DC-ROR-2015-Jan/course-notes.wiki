@@ -5,7 +5,7 @@ Note: GitHub provides some guidelines on Markdown format above, but if you can't
 -Katherine
 
 ##Foundational
-* - [p vs puts](https://github.com/mud-turtles-2014/phase-1-guide/wiki/p-vs-puts) - Understanding the difference between p and puts so that you can use them correctly and implement them in your own classes
+* - [p vs puts](https://github.com/TIY-DC-ROR-2015-Jan/course-notes/wiki/p-v-puts) - Understanding the difference between p and puts so that you can use them correctly and implement them in your own classes
 
 ## Object Oriented Design
 * [Sandi Metz talk at Railsconf 2014](https://www.youtube.com/watch?v=8bZh5LMaSmE) - Helpful for seeing Sandi walk through the principles she discussed in her book. Great supplement to the book, especially if the concepts went over your head first time around
